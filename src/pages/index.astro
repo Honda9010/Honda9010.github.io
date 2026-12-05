@@ -6,7 +6,10 @@ import StoryCard from '../components/StoryCard.astro';
 import { getJournal, sectionNames, siteName, storyUrl } from '../lib/content';
 
 const { albums, stories, albumsById } = await getJournal();
-const featured = stories.find((story) => story.data.featured) ?? stories[0];
+const featured =
+  stories.find((story) => story.data.pinned) ??
+  stories.find((story) => story.data.featured) ??
+  stories[0];
 const leadAlbum = featured?.data.album && albumsById.get(featured.data.album.id);
 const leadPhoto = featured?.data.cover ?? leadAlbum?.data.photos[0];
 const leadCredit = leadAlbum?.data.photos.find((photo) => photo.image.src === leadPhoto?.image.src)?.credit;

@@ -30,6 +30,7 @@ const stories = defineCollection({
     album: reference('albums').optional(),
     cover: z.object({ image: image(), alt: z.string() }).optional(),
     featured: z.boolean().default(false),
+    pinned: z.boolean().default(false),
     demo: z.boolean().default(false),
     draft: z.boolean().default(false),
   }),

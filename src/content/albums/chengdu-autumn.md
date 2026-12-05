@@ -4,6 +4,7 @@ description: 木芙蓉开在环球中心下面。猛虎俯身嗅花。
 location: 中国 · 四川成都
 theme: 城市
 featured: true
+order: 20
 photos:
   - image: ../../assets/chengdu-autumn/01-furong-global-center.jpg
     alt: 前景是粉白色的木芙蓉花与花苞，背后是环球中心巨大的弧形屋顶和蓝天

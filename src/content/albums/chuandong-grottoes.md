@@ -4,6 +4,7 @@ description: 石头上的时间停了，花上的时间在走。
 location: 中国 · 四川
 theme: 石窟
 featured: true
+order: 30
 photos:
   - image: ../../assets/chuandong-grottoes/01-zizhu-guanyin-detail.jpg
     alt: 紫竹观音的上半身，头戴高冠，蓝色披帛残彩，背后岩壁绘着竹纹

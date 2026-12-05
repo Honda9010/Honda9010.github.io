@@ -4,6 +4,7 @@ description: 准备了两次没走成，没准备的那次走完了。
 location: 中国 · 川藏线
 theme: 公路
 featured: true
+order: 40
 photos:
   - image: ../../assets/route-318/01-valley-clouds.jpg
     alt: 山谷里的云压得很低，河在谷底绕出几道弯，远处立着输电塔

@@ -3,7 +3,7 @@ title: 多洛米蒂的晨雾
 description: 在林间公路、山谷与湖面的倒影之间，看雾如何改变同一片风景。
 location: 意大利 · 多洛米蒂
 theme: 山野
-featured: true
+featured: false
 demo: true
 photos:
   - image: ../../assets/demo/dolomites-forest.jpg

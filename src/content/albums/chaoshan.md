@@ -4,6 +4,7 @@ description: 街、人、吃，三样东西拼出来的潮汕。
 location: 中国 · 广东潮州
 theme: 市井
 featured: true
+order: 10
 photos:
   - image: ../../assets/chaoshan/01-morning-market.jpg
     alt: 早市街上，摊贩、行人和电动车挤在一处

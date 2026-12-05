@@ -25,7 +25,12 @@ export async function getJournal() {
     getCollection('albums'),
     getCollection('stories', ({ data }) => !data.draft),
   ]);
-  albums.sort((a, b) => Number(b.data.featured) - Number(a.data.featured) || a.id.localeCompare(b.id));
+  albums.sort(
+    (a, b) =>
+      Number(b.data.featured) - Number(a.data.featured) ||
+      a.data.order - b.data.order ||
+      a.id.localeCompare(b.id)
+  );
   stories.sort((a, b) => b.data.date.getTime() - a.data.date.getTime() || a.id.localeCompare(b.id));
   return { albums, stories, albumsById: new Map(albums.map((album) => [album.id, album])) };
 }

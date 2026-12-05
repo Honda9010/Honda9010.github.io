@@ -11,6 +11,7 @@ const albums = defineCollection({
     theme: z.string(),
     demo: z.boolean().default(false),
     featured: z.boolean().default(false),
+    order: z.number().default(100),
     photos: z.array(z.object({
       image: image(),
       alt: z.string(),

@@ -46,7 +46,30 @@ const navigation = [
     <main id="content"><slot /></main>
     <footer class="site-footer shell">
       <a href="/" class="wordmark">{siteName}</a>
+      <p class="site-visits" hidden>
+        <span id="busuanzi_container_site_pv">访问 <span id="busuanzi_value_site_pv">—</span> 次</span>
+        <span aria-hidden="true">·</span>
+        <span id="busuanzi_container_site_uv">访客 <span id="busuanzi_value_site_uv">—</span> 人</span>
+      </p>
       <a href="/links/">友情链接 <span aria-hidden="true">↗</span></a>
     </footer>
+    <script is:inline async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+    <script is:inline>
+      (function () {
+        var box = document.querySelector('.site-visits');
+        var pv = document.getElementById('busuanzi_value_site_pv');
+        if (!box || !pv) return;
+        var tries = 0;
+        var timer = setInterval(function () {
+          var v = (pv.textContent || '').trim();
+          if (v && v !== '—') {
+            box.hidden = false;
+            clearInterval(timer);
+          } else if (++tries > 40) {
+            clearInterval(timer);
+          }
+        }, 200);
+      })();
+    </script>
   </body>
 </html>
